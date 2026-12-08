@@ -52,7 +52,15 @@ Repite los pasos 1 y 4 con cada asistente que quieras instalar.
 ### En ChatGPT
 
 - **Si tu empresa tiene ChatGPT Business o Enterprise**, en el menú de la izquierda entra en **Plugins**, pestaña **Skills**, pulsa **Add** y después **Upload from your computer**, y sube el mismo archivo `.zip`. Si no ves esa opción, puede que la persona que administra la cuenta de tu empresa tenga que activarla.
-- **Si usas ChatGPT gratis o Plus**, de momento esta opción no está disponible. Usa la **Opción B** de aquí abajo: funciona igual de bien.
+- **Si usas ChatGPT gratis, Go, Plus o Pro**, no puedes instalar skills, pero puedes hacer algo casi igual: crear un **Proyecto** para cada asistente. Pegas su texto **una sola vez** y a partir de ahí lo usa en todas las conversaciones de ese proyecto:
+
+  1. Abre [chatgpt.com](https://chatgpt.com). En el menú de la izquierda, pulsa **Nuevo proyecto** (*New project*).
+  2. Ponle el nombre del asistente, por ejemplo *Reseñas*, y créalo.
+  3. Dentro del proyecto, busca **Instrucciones** (*Instructions*). Suele estar en el botón de los tres puntos o en la configuración del proyecto.
+  4. En la tabla de arriba, pulsa **Abrir** en la columna *Copiar y pegar* del asistente, copia el texto (botón de los dos cuadraditos) y pégalo en las instrucciones. Guarda.
+  5. Listo. Cada vez que necesites ese asistente, entra en su proyecto y abre un chat nuevo **dentro** de él. Escribe, por ejemplo, *"Hola"*, y empezará a preguntarte.
+
+  Los nombres de los botones pueden cambiar un poco según la versión de ChatGPT.
 
 ## Opción B: copiar y pegar (sirve en cualquier sitio)
 
