@@ -8,7 +8,7 @@
   <img alt="Sin saber programar" src="https://img.shields.io/badge/sin_saber-programar-44403c?style=for-the-badge">
 </p>
 
-<h3 align="center">Contestar una reseña, hacer un presupuesto, reclamar una factura.<br>Lo que te quita una tarde, en cinco minutos.</h3>
+<h3 align="center">Contestar una reseña, hacer un presupuesto, reclamar una factura, publicar en redes.<br>Lo que te quita una tarde, en cinco minutos.</h3>
 
 ---
 
@@ -25,6 +25,11 @@ No hay que instalar nada. No hay que saber de tecnología. Es gratis.
 | 1 | **Responder reseñas** | Contestar opiniones de Google, también las malas o injustas, quedando bien ante los próximos clientes | [Abrir](responder-resenas/SKILL.md) |
 | 2 | **Hacer un presupuesto** | Pasar de unas notas sueltas a un presupuesto claro y profesional, con IVA y lo que no incluye | [Abrir](presupuesto-a-cliente/SKILL.md) |
 | 3 | **Reclamar una factura** | Cobrar lo que te deben paso a paso, sin perder al cliente | [Abrir](reclamar-impago/SKILL.md) |
+| 4 | **Escribir un correo difícil** | Responder una queja, avisar de un retraso, subir precios o decir que no, sin perder al cliente | [Abrir](email-dificil/SKILL.md) |
+| 5 | **Publicar en redes** | Tener ideas y textos para una semana de Instagram, Facebook o Google, con lo que ya haces cada día | [Abrir](publicaciones-redes/SKILL.md) |
+| 6 | **Describir tus productos** | Textos que venden para tu tienda online, tu carta o Wallapop, sin inventar nada | [Abrir](ficha-de-producto/SKILL.md) |
+| 7 | **Buscar a alguien para trabajar** | Una oferta de empleo clara, con sueldo y horario, y sin frases que la ley prohíbe | [Abrir](oferta-de-empleo/SKILL.md) |
+| 8 | **Textos de protección de datos** | Un primer borrador del cartel o la casilla de privacidad, para revisarlo con tu gestoría | [Abrir](textos-privacidad/SKILL.md) |
 
 ## Cómo se usa: 4 pasos
 
@@ -59,6 +64,11 @@ Cada asistente trae un caso resuelto, para que veas el resultado antes de probar
 - [Respuesta a una reseña de 2 estrellas de una pizzería](responder-resenas/ejemplos/ejemplo.md)
 - [Presupuesto de la reforma de un baño](presupuesto-a-cliente/ejemplos/ejemplo.md)
 - [Aviso de pago a un cliente que se retrasa](reclamar-impago/ejemplos/ejemplo.md)
+- [Aviso de subida de precios de una peluquería](email-dificil/ejemplos/ejemplo.md)
+- [Una semana de Instagram para una panadería](publicaciones-redes/ejemplos/ejemplo.md)
+- [Ficha de una taza de cerámica hecha a mano](ficha-de-producto/ejemplos/ejemplo.md)
+- [Oferta de camarero/a para un bar](oferta-de-empleo/ejemplos/ejemplo.md)
+- [Texto de privacidad para una academia](textos-privacidad/ejemplos/ejemplo.md)
 
 ## Preguntas frecuentes
 
