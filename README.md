@@ -14,28 +14,51 @@
 
 ## ¿Qué es esto?
 
-Son **asistentes listos para usar** con ChatGPT (o Claude, o Gemini). Cada uno es un texto que copias y pegas en el chat. A partir de ahí, la IA sabe exactamente qué hacer: **te hace preguntas sencillas, una a una**, y al final te da el texto terminado para enviarlo.
+Son **asistentes listos para usar** con Claude, ChatGPT o Gemini. Los **instalas una vez** (o, si lo prefieres, copias y pegas su texto en el chat). A partir de ahí, la IA sabe exactamente qué hacer: **te hace preguntas sencillas, una a una**, y al final te da el texto terminado para enviarlo.
 
-No hay que instalar nada. No hay que saber de tecnología. Es gratis.
+No hay que saber de tecnología. Es gratis.
 
 ## Elige tu asistente
 
-| | Asistente | Te ayuda a… | Para usarlo |
-|---|---|---|---|
-| 1 | **Responder reseñas** | Contestar opiniones de Google, también las malas o injustas, quedando bien ante los próximos clientes | [Abrir](responder-resenas/SKILL.md) |
-| 2 | **Hacer un presupuesto** | Pasar de unas notas sueltas a un presupuesto claro y profesional, con IVA y lo que no incluye | [Abrir](presupuesto-a-cliente/SKILL.md) |
-| 3 | **Reclamar una factura** | Cobrar lo que te deben paso a paso, sin perder al cliente | [Abrir](reclamar-impago/SKILL.md) |
-| 4 | **Escribir un correo difícil** | Responder una queja, avisar de un retraso, subir precios o decir que no, sin perder al cliente | [Abrir](email-dificil/SKILL.md) |
-| 5 | **Publicar en redes** | Tener ideas y textos para una semana de Instagram, Facebook o Google, con lo que ya haces cada día | [Abrir](publicaciones-redes/SKILL.md) |
-| 6 | **Describir tus productos** | Textos que venden para tu tienda online, tu carta o Wallapop, sin inventar nada | [Abrir](ficha-de-producto/SKILL.md) |
-| 7 | **Buscar a alguien para trabajar** | Una oferta de empleo clara, con sueldo y horario, y sin frases que la ley prohíbe | [Abrir](oferta-de-empleo/SKILL.md) |
-| 8 | **Textos de protección de datos** | Un primer borrador del cartel o la casilla de privacidad, para revisarlo con tu gestoría | [Abrir](textos-privacidad/SKILL.md) |
+| | Asistente | Te ayuda a… | Instalar | Copiar y pegar |
+|---|---|---|---|---|
+| 1 | **Responder reseñas** | Contestar opiniones de Google, también las malas o injustas, quedando bien ante los próximos clientes | [Descargar](https://github.com/pabloguti/metodo-pymes/releases/latest/download/responder-resenas.zip) | [Abrir](responder-resenas/SKILL.md) |
+| 2 | **Hacer un presupuesto** | Pasar de unas notas sueltas a un presupuesto claro y profesional, con IVA y lo que no incluye | [Descargar](https://github.com/pabloguti/metodo-pymes/releases/latest/download/presupuesto-a-cliente.zip) | [Abrir](presupuesto-a-cliente/SKILL.md) |
+| 3 | **Reclamar una factura** | Cobrar lo que te deben paso a paso, sin perder al cliente | [Descargar](https://github.com/pabloguti/metodo-pymes/releases/latest/download/reclamar-impago.zip) | [Abrir](reclamar-impago/SKILL.md) |
+| 4 | **Escribir un correo difícil** | Responder una queja, avisar de un retraso, subir precios o decir que no, sin perder al cliente | [Descargar](https://github.com/pabloguti/metodo-pymes/releases/latest/download/email-dificil.zip) | [Abrir](email-dificil/SKILL.md) |
+| 5 | **Publicar en redes** | Tener ideas y textos para una semana de Instagram, Facebook o Google, con lo que ya haces cada día | [Descargar](https://github.com/pabloguti/metodo-pymes/releases/latest/download/publicaciones-redes.zip) | [Abrir](publicaciones-redes/SKILL.md) |
+| 6 | **Describir tus productos** | Textos que venden para tu tienda online, tu carta o Wallapop, sin inventar nada | [Descargar](https://github.com/pabloguti/metodo-pymes/releases/latest/download/ficha-de-producto.zip) | [Abrir](ficha-de-producto/SKILL.md) |
+| 7 | **Buscar a alguien para trabajar** | Una oferta de empleo clara, con sueldo y horario, y sin frases que la ley prohíbe | [Descargar](https://github.com/pabloguti/metodo-pymes/releases/latest/download/oferta-de-empleo.zip) | [Abrir](oferta-de-empleo/SKILL.md) |
+| 8 | **Textos de protección de datos** | Un primer borrador del cartel o la casilla de privacidad, para revisarlo con tu gestoría | [Descargar](https://github.com/pabloguti/metodo-pymes/releases/latest/download/textos-privacidad.zip) | [Abrir](textos-privacidad/SKILL.md) |
 
-## Cómo se usa: 4 pasos
+## Opción A: instálalo una vez y olvídate (recomendado)
+
+Así no tienes que pegar nada nunca más: el asistente se queda guardado en tu cuenta y la IA lo usa sola cuando le pides algo que encaja.
+
+### En Claude (funciona con la cuenta gratuita)
+
+1. **Descarga el asistente.** En la tabla de arriba, pulsa **Descargar** en el que quieras. Se guarda un archivo que termina en `.zip` en tu carpeta de Descargas. **No hace falta abrirlo.**
+2. **Entra en Claude.** Abre [claude.ai](https://claude.ai) e inicia sesión. Si no tienes cuenta, puedes crearla gratis con tu correo.
+3. **Ve a la sección de skills.** Abre directamente [claude.ai/customize/skills](https://claude.ai/customize/skills), o pulsa en **Personalizar** (*Customize*) y luego en **Skills**. "Skill" significa "habilidad": así llama Claude a estos asistentes.
+4. **Sube el archivo.** Pulsa el botón **+**, después **Crear skill** (*Create skill*) y elige **Subir una skill** (*Upload a skill*). Busca en tu carpeta de Descargas el archivo `.zip` del paso 1 y selecciónalo.
+5. **Comprueba que está encendido.** El asistente aparece en la lista con un interruptor: tiene que estar **activado**.
+
+> **Si Claude te pide activar la "ejecución de código" o la "creación de archivos"**, actívala: es lo que le permite usar estos asistentes. No tienes que programar nada.
+
+**Para usarlo:** abre un chat nuevo en Claude y pide lo que necesitas con tus palabras, por ejemplo *"Ayúdame a contestar una reseña de Google"*. Claude se dará cuenta y usará el asistente.
+
+Repite los pasos 1 y 4 con cada asistente que quieras instalar.
+
+### En ChatGPT
+
+- **Si tu empresa tiene ChatGPT Business o Enterprise**, en el menú de la izquierda entra en **Plugins**, pestaña **Skills**, pulsa **Add** y después **Upload from your computer**, y sube el mismo archivo `.zip`. Si no ves esa opción, puede que la persona que administra la cuenta de tu empresa tenga que activarla.
+- **Si usas ChatGPT gratis o Plus**, de momento esta opción no está disponible. Usa la **Opción B** de aquí abajo: funciona igual de bien.
+
+## Opción B: copiar y pegar (sirve en cualquier sitio)
 
 ### Paso 1. Abre el asistente
 
-En la tabla de arriba, pulsa **Abrir** en el que quieras. Verás una página con un texto largo. Ese texto son las instrucciones para la IA: **no hace falta que lo leas**.
+En la tabla de arriba, pulsa **Abrir** en la columna *Copiar y pegar*. Verás una página con un texto largo. Ese texto son las instrucciones para la IA: **no hace falta que lo leas**.
 
 ### Paso 2. Copia el texto
 
