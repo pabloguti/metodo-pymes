@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="método pymes: la IA te echa una mano con el día a día de tu negocio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7ed"/>
+      <stop offset="1" stop-color="#ffedd5"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="400" fill="url(#bg)"/>
+
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="80" y="140" font-size="84" font-weight="800" fill="#1c1917" letter-spacing="-2">método</text>
+    <text x="80" y="210" font-size="56" font-weight="800" fill="#ea580c" letter-spacing="-1">pymes</text>
+    <rect x="84" y="232" width="250" height="6" rx="3" fill="url(#accent)"/>
+    <text x="80" y="290" font-size="30" fill="#44403c">La IA te echa una mano con el día a día</text>
+    <text x="80" y="330" font-size="30" fill="#44403c">de tu negocio. Sin saber nada de tecnología.</text>
+  </g>
+
+  <!-- Conversacion -->
+  <g transform="translate(780 60)" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19">
+    <rect width="420" height="280" rx="18" fill="#ffffff" stroke="#fed7aa"/>
+    <rect x="20" y="22" width="300" height="64" rx="14" fill="#f5f5f4"/>
+    <text x="38" y="50" fill="#292524">Te ayudo con el presupuesto.</text>
+    <text x="38" y="74" fill="#292524">¿Para qué cliente es?</text>
+    <rect x="150" y="104" width="250" height="40" rx="14" fill="#ea580c"/>
+    <text x="168" y="130" fill="#ffffff">Reforma de un baño</text>
+    <rect x="20" y="162" width="340" height="64" rx="14" fill="#f5f5f4"/>
+    <text x="38" y="190" fill="#292524">Perfecto. ¿Qué trabajos incluye</text>
+    <text x="38" y="214" fill="#292524">y cuánto cobras por cada uno?</text>
+    <circle cx="44" cy="252" r="5" fill="#a8a29e"/>
+    <circle cx="62" cy="252" r="5" fill="#a8a29e"/>
+    <circle cx="80" cy="252" r="5" fill="#a8a29e"/>
+  </g>
+</svg>
